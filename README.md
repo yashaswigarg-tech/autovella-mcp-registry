@@ -1,5 +1,7 @@
 # Autovella MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yashaswigarg-tech-autovella-mcp-registry-71c93ed3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yashaswigarg-tech-autovella-mcp-registry-71c93ed3)
+
 Autovella is a PSA platform for agencies and other service businesses. It keeps CRM, projects, timesheets, expenses and invoicing in one place. This MCP server lets an AI assistant work with that data as you, with your own role and permissions.
 
 - **Server URL:** `https://mcp.autovella.cloud/mcp` (Streamable HTTP, hosted by Autovella)
