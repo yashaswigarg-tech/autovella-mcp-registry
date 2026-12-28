@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yashaswigarg-tech/autovella",
+  "title": "Autovella",
+  "description": "Project management, CRM, timesheets and invoicing (PSA) for agencies and service businesses.",
+  "version": "1.0.0",
+  "websiteUrl": "https://autovella.com/knowledge-base/connecting-claude-chatgpt-grok-and-gemini-to-autovella",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.autovella.cloud/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Only for coding tools: 'Bearer ' followed by a personal access token (starts with pat_) made in your Autovella Profile, MCP card. Web assistants sign in with OAuth and need no token.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
