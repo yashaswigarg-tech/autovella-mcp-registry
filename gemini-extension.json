@@ -1,0 +1,19 @@
+{
+  "name": "autovella",
+  "version": "1.0.0",
+  "description": "Work with your Autovella projects, CRM, timesheets and invoices.",
+  "mcpServers": {
+    "autovella": {
+      "httpUrl": "https://mcp.autovella.cloud/mcp",
+      "headers": { "Authorization": "Bearer ${AUTOVELLA_TOKEN}" }
+    }
+  },
+  "settings": [
+    {
+      "name": "Autovella token",
+      "description": "Personal access token from your Autovella Profile, MCP card. It starts with pat_.",
+      "envVar": "AUTOVELLA_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
